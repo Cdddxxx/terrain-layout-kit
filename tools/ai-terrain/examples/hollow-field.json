@@ -1,0 +1,113 @@
+{
+  "id": "basalt-pass",
+  "title": "Basalt Pass",
+  "seed": 2147,
+  "sourceStatus": "SYNTHETIC_DEMO",
+  "artDirection": "ink green, clay, sea glass",
+  "creativeSignature": "A canyon traversal benchmark made entirely from procedural primitives.",
+  "stationRange": [
+    64,
+    112
+  ],
+  "assets": [
+    {
+      "id": "shell-arch",
+      "name": "shell-arch",
+      "role": "structure",
+      "method": "model",
+      "geometry": "arch",
+      "count": 4,
+      "description": "uneven asymmetrical layered rock arch with a clear traversable opening, open underside, not a solid blocked cave",
+      "color": "#938095",
+      "placement": {
+        "stations": [
+          75,
+          98
+        ],
+        "laterals": [
+          -80,
+          120
+        ],
+        "scale": 4,
+        "attach": "ground"
+      }
+    },
+    {
+      "id": "wall-lamp",
+      "name": "wall-lamp",
+      "role": "prop",
+      "method": "model",
+      "geometry": "lantern",
+      "count": 6,
+      "description": "single detachable matte bronze bracket lamp with a turquoise translucent light chamber; no surrounding cave wall",
+      "color": "#d5a77a",
+      "placement": {
+        "stations": [
+          74,
+          98
+        ],
+        "laterals": [
+          -650,
+          -530
+        ],
+        "elevation": 240,
+        "scale": 0.65,
+        "attach": "wall"
+      }
+    },
+    {
+      "id": "facet-boulder",
+      "name": "facet-boulder",
+      "role": "prop",
+      "method": "procedural",
+      "geometry": "rock",
+      "count": 12,
+      "description": "irregular eroded warm stone without moss baked into the texture",
+      "color": "#c6ab91",
+      "placement": {
+        "stations": [
+          65,
+          108
+        ],
+        "laterals": [
+          350,
+          1600
+        ],
+        "scale": 1.8,
+        "attach": "ground"
+      }
+    },
+    {
+      "id": "glow-fungus",
+      "name": "glow-fungus",
+      "role": "prop",
+      "method": "procedural",
+      "geometry": "mushroom",
+      "count": 10,
+      "description": "single mushroom with a shallow turquoise cap and stem, not a whole cave mushroom carpet",
+      "color": "#77c6bf",
+      "placement": {
+        "stations": [
+          78,
+          101
+        ],
+        "laterals": [
+          -910,
+          -620
+        ],
+        "scale": 0.8,
+        "attach": "ground"
+      }
+    },
+    {
+      "id": "ambient-glow",
+      "name": "ambient-glow",
+      "role": "effect",
+      "method": "runtime",
+      "geometry": "none",
+      "count": 0,
+      "description": "runtime controlled dynamic emissive halo following the standalone lantern; no light baked into cave texture",
+      "color": "#a9f1da"
+    }
+  ]
+}
